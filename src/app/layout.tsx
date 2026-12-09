@@ -5,6 +5,7 @@ import { SiteFooter } from "@/components/SiteFooter";
 import "./globals.css";
 import "./premium.css";
 import "./image-tuning.css";
+import "./holding.css";
 
 const serif = Cormorant_Garamond({
   subsets: ["latin"],
@@ -19,11 +20,11 @@ const sans = Manrope({
 
 export const metadata: Metadata = {
   title: {
-    default: "Convergent Consulting Group",
+    default: "Convergent Consulting Group, LLC",
     template: "%s | Convergent",
   },
   description:
-    "The professional home of Brian and Bethany Cooper. Speaking, coaching, creative consulting, app development, writing, and meaningful ventures.",
+    "Convergent Consulting Group, LLC is the holding company for the ventures Brian and Bethany Cooper are building.",
 };
 
 export default function RootLayout({
