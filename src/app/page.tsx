@@ -11,7 +11,6 @@ export default function Home() {
           </p>
         </div>
       </section>
-
       <section id="about" className="holding-section holding-about" aria-labelledby="about-title">
         <div>
           <h2 id="about-title">About</h2>
@@ -33,7 +32,6 @@ export default function Home() {
           />
         </div>
       </section>
-
       <section id="companies" className="holding-section holding-companies" aria-labelledby="companies-title">
         <h2 id="companies-title">Our Companies</h2>
         <p>
@@ -59,6 +57,22 @@ export default function Home() {
             </p>
             <span className="text-link">Visit Project 326</span>
           </a>
+          <article className="holding-card">
+            <p className="eyebrow">Ministry</p>
+            <h3>Be Ignited Ministries</h3>
+            <p>
+              Bethany Cooper&apos;s ministry. She is working on her book, and
+              people can hire her for speaking engagements.
+            </p>
+          </article>
+          <article className="holding-card">
+            <p className="eyebrow">Publishing</p>
+            <h3>Firstsong</h3>
+            <p>
+              A publishing house for books that bring hope, light, and life to
+              the world, for readers everywhere.
+            </p>
+          </article>
         </div>
       </section>
     </>
