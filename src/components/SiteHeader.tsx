@@ -56,7 +56,7 @@ export function SiteHeader() {
       {menuOpen ? (
         <nav id="mobile-navigation" className="mobile-nav" aria-label="Mobile navigation">
           {navLinks.map((link) => (
-            <Link key={link.href} href={link.href} onClick={() => setMenuOpen(false)}>
+            <Link className="mobile-nav-link" key={link.href} href={link.href} onClick={() => setMenuOpen(false)}>
               {link.label}
             </Link>
           ))}
@@ -86,7 +86,7 @@ export function SiteHeader() {
             cursor: pointer;
           }
           .mobile-menu-button:focus-visible,
-          .mobile-nav a:focus-visible {
+          .mobile-nav-link:focus-visible {
             outline: 2px solid currentColor;
             outline-offset: 3px;
           }
@@ -125,7 +125,7 @@ export function SiteHeader() {
             border-bottom: 1px solid var(--ep-line, rgba(23, 23, 20, 0.12));
             box-shadow: 0 18px 30px rgba(23, 23, 20, 0.08);
           }
-          .mobile-nav a {
+          .mobile-nav-link {
             padding: 14px 0;
             border-top: 1px solid var(--ep-line, rgba(23, 23, 20, 0.12));
             color: var(--ep-ink, #171714);
@@ -134,7 +134,7 @@ export function SiteHeader() {
             letter-spacing: 0.12em;
             text-transform: uppercase;
           }
-          .mobile-nav a:first-child {
+          .mobile-nav-link:first-child {
             border-top: 0;
           }
         }
