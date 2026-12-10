@@ -20,9 +20,8 @@ export default function Home() {
             company for the startups and creative ventures we build together.
           </p>
           <p>
-            I&apos;m Brian Cooper, a pastor, author, and software developer.
-            Bethany Cooper is a coach with Last Year Single and Director of
-            Operations and Ministry Development at Villas Wesleyan Church.
+            I&apos;m Brian Cooper, a lead pastor, author, and software developer.
+            Bethany Cooper is a Heart Work coach with Last Year Single and an executive pastor at Villas Church.
           </p>
         </div>
         <div className="holding-photo">
