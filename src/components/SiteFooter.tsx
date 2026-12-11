@@ -8,6 +8,7 @@ export function SiteFooter() {
           hello@convergentconsultinggroup.com
         </a>
       </p>
+      <a className="holding-studio-credit" href="https://swingarmstudios.com" target="_blank" rel="noopener noreferrer" aria-label="Built by Swing Arm Studios (opens in new tab)"><img src="/swing-arm-5-clean-navy-tile.png" width={26} height={26} alt="" />Built by Swing Λrm Studios</a>
     </footer>
   );
 }

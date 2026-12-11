@@ -103,3 +103,9 @@
     grid-template-columns: 1fr;
   }
 }
+
+/* Small, responsive website maker credit under the holding-company footer. */
+.holding-footer .holding-studio-credit{display:inline-flex;align-items:center;gap:8px;flex-basis:100%;width:max-content;max-width:100%;font-size:11px;color:rgba(255,255,255,.72);text-decoration:none}
+.holding-footer .holding-studio-credit img{width:26px;height:26px;flex:none;border-radius:6px}
+.holding-footer .holding-studio-credit:hover{text-decoration:underline;color:#fff}
+.holding-footer .holding-studio-credit:focus-visible{outline:2px solid #efb978;outline-offset:4px}
